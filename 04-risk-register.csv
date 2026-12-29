@@ -1,0 +1,11 @@
+ID,Risk,Owner,Likelihood,Impact,Score,Treatment,Actions,Annex A,Residual L,Residual I,Residual score,Status
+R01,Phishing leads to stolen Microsoft 365 account,Head of IT,4,4,16,Reduce,Enforce MFA; phishing training,5.17; 6.3; 8.5,2,4,8,Open
+R02,Public AWS storage exposes customer data,Engineering Lead,3,5,15,Reduce,Block public access; monthly configuration review,5.23; 8.9,1,5,5,Open
+R03,Unpatched library exploited in the web app,Engineering Lead,4,4,16,Reduce,Dependency scanning; 14-day patch target,8.8; 8.28,2,4,8,Open
+R04,Leaver keeps access,HR Manager,3,4,12,Reduce,Same-day leaver checklist; quarterly access review,5.18; 6.5,1,4,4,Open
+R05,Ransomware encrypts laptops or files,Head of IT,3,5,15,Reduce,Endpoint protection; protected backups; restore tests,8.7; 8.13,2,4,8,Open
+R06,Lost or stolen laptop,Head of IT,3,3,9,Reduce,Disk encryption; remote wipe,7.9; 8.1,3,1,3,Open
+R07,Payment processor suffers a breach,Managing Director,2,5,10,Share,Contract security terms; yearly supplier review,5.19; 5.20; 5.22,2,4,8,Open
+R08,Cloud region outage stops the service,Engineering Lead,2,4,8,Reduce,Recovery plan; yearly recovery test,5.30; 8.14,2,3,6,Open
+R09,Incident is noticed late,Head of IT,3,4,12,Reduce,Central logging and alerts; reporting route,6.8; 8.15; 8.16,2,3,6,Open
+R10,Staff paste customer data into unapproved AI tools,Head of IT,4,3,12,Reduce,Acceptable use rule; approved tool list; training,5.10; 6.3,2,3,6,Open

@@ -1,0 +1,94 @@
+Control,Short name,Applicable,Reason,Implementation status
+A.5.1,Security policies,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.5.2,Security roles,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.5.3,Separating conflicting duties,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.5.4,Management responsibilities,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.5.5,Contact with authorities,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.5.6,Contact with specialist groups,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.5.7,Threat intelligence,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.5.8,Security in projects,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.5.9,Asset inventory,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.5.10,Acceptable use,Yes,Treats R10,Planned
+A.5.11,Return of assets,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.5.12,Classifying information,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.5.13,Labelling information,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.5.14,Transferring information,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.5.15,Access control,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.5.16,Identity management,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.5.17,Passwords and authentication secrets,Yes,Treats R01,Planned
+A.5.18,Access rights,Yes,Treats R04,Planned
+A.5.19,Supplier relationships,Yes,Treats R07,Planned
+A.5.20,Supplier agreements,Yes,Treats R07,Planned
+A.5.21,ICT supply chain,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.5.22,Supplier monitoring and change,Yes,Treats R07,Planned
+A.5.23,Cloud services,Yes,Treats R02,Planned
+A.5.24,Incident planning,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.5.25,Assessing security events,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.5.26,Responding to incidents,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.5.27,Learning from incidents,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.5.28,Collecting evidence,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.5.29,Security during disruption,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.5.30,ICT readiness for continuity,Yes,Treats R08,Planned
+A.5.31,Legal and contract requirements,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.5.32,Intellectual property,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.5.33,Protecting records,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.5.34,Privacy and personal data,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.5.35,Independent review,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.5.36,Compliance with internal rules,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.5.37,Documented operating procedures,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.6.1,Staff screening,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.6.2,Employment terms,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.6.3,Awareness and training,Yes,"Treats R01, R10",Planned
+A.6.4,Disciplinary process,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.6.5,Duties after leaving or role change,Yes,Treats R04,Planned
+A.6.6,Confidentiality agreements,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.6.7,Remote working,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.6.8,Reporting security events,Yes,Treats R09,Planned
+A.7.1,Physical perimeters,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.7.2,Entry control,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.7.3,Securing offices and rooms,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.7.4,Physical monitoring,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.7.5,Environmental threats,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.7.6,Working in secure areas,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.7.7,Clear desk and screen,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.7.8,Equipment placement,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.7.9,Assets off site,Yes,Treats R06,Planned
+A.7.10,Storage media,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.7.11,Utilities,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.7.12,Cabling,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.7.13,Equipment maintenance,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.7.14,Secure disposal or reuse,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.8.1,User devices,Yes,Treats R06,Planned
+A.8.2,Privileged access,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.8.3,Restricting information access,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.8.4,Access to source code,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.8.5,Secure authentication,Yes,Treats R01,Planned
+A.8.6,Capacity management,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.8.7,Malware protection,Yes,Treats R05,Planned
+A.8.8,Vulnerability management,Yes,Treats R03,Planned
+A.8.9,Configuration management,Yes,Treats R02,Planned
+A.8.10,Deleting information,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.8.11,Data masking,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.8.12,Data leakage prevention,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.8.13,Backups,Yes,Treats R05,Planned
+A.8.14,Redundancy,Yes,Treats R08,Planned
+A.8.15,Logging,Yes,Treats R09,Planned
+A.8.16,Monitoring,Yes,Treats R09,Planned
+A.8.17,Clock synchronisation,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.8.18,Privileged utility programs,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.8.19,Installing software,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.8.20,Network security,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.8.21,Security of network services,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.8.22,Network segregation,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.8.23,Web filtering,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.8.24,Cryptography,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.8.25,Secure development life cycle,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.8.26,Application security requirements,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.8.27,Secure architecture,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.8.28,Secure coding,Yes,Treats R03,Planned
+A.8.29,Security testing,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.8.30,Outsourced development,No,All development is done by employees,Not applicable
+A.8.31,"Separating dev, test and live",Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.8.32,Change management,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.8.33,Test data,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
+A.8.34,Protecting systems during audit testing,Yes,"Baseline need for the in-scope service, staff or office",To be assessed
